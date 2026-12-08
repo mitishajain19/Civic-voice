@@ -1,4 +1,4 @@
-cat << 'EOF' >> .gitignore
+cat > .gitignore <<'EOF'
 # Node
 node_modules/
 frontend/node_modules/
